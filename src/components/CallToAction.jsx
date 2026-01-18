@@ -18,7 +18,9 @@ const CallToAction = () => {
           <a href="#contact">Get Free Quote</a>
         </button>
         <button className="bg-blue-600 py-2 px-6 text-white text-xl rounded-lg">
-          <a href="tel:9811732145">Talk on WhatsApp</a>
+          <a href="https://api.whatsapp.com/send/?phone=919811732145&text=Hi+Kapoor+Web+Solutions%2C+I+want+a+website+for+my+business.+Please+share+details.&type=phone_number&app_absent=0">
+            Talk on WhatsApp
+          </a>
         </button>
       </div>
     </section>

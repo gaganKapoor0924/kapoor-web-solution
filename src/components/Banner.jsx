@@ -49,7 +49,9 @@ const Banner = () => {
           <a href="#contact">Get Free Website Quote</a>
         </button>
         <button className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-800 transition-all delay-75 duration-300 cursor-pointer">
-          <a href="tel:9811732145">Chat on WhatsApp</a>
+          <a href="https://api.whatsapp.com/send/?phone=919811732145&text=Hi+Kapoor+Web+Solutions%2C+I+want+a+website+for+my+business.+Please+share+details.&type=phone_number&app_absent=0">
+            Chat on WhatsApp
+          </a>
         </button>
       </div>
     </section>
